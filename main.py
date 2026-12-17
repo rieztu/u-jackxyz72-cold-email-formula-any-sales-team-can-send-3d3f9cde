@@ -10,7 +10,7 @@ ENTRY = """SUBJECTS (pick one):
 1. {{first_name}}, quick idea for {{company}}
 2. Saw {{trigger}} — worth a look?
 3. {{pain}} at {{company}}?
-4. A 2-minute idea, no pitch deck
+4. A 2-minute idea for {{company}}, no pitch deck
 
 Hi {{first_name}} — saw {{trigger: launch / hire / post}} at {{company}}. Teams like {{peer}} usually hit {{pain}} when {{situation}}; {{product}} fixes it by {{mechanism}}, so you get {{outcome}} without {{usual_tradeoff}}.
 
